@@ -17,8 +17,8 @@ import kotlin.math.min
 class RoutineCore : IRoutineCore {
     // Init the score of 0
     private var score = 0
-    // Init the element number of 1 - Based on the required business logic
-    private var elementNumber = 1
+    // Init the element number of 0 - Based on the required business logic
+    private var elementNumber = 0
     // Init the deduction flag to false - will be used later
     private var deductionTaken = false
     // Init the logger - RoutineCore
@@ -46,12 +46,15 @@ class RoutineCore : IRoutineCore {
             return
         }
 
+        val oldElementNumber = elementNumber
+        elementNumber++
+
         // Look up the points for the current element
-        // Element 1-3 -> +1
+        // Element 0-3 -> +1
         // Element 4-7 -> +2
         // Element 8-10 -> +3
         val pointsToAdd = when (elementNumber) {
-            in 1..3 -> 1
+            in 0..3 -> 1
             in 4..7 -> 2
             in 8..10 -> 3
             else -> 0
@@ -61,8 +64,6 @@ class RoutineCore : IRoutineCore {
         val oldScore = score
         score = min(20, score + pointsToAdd)
         this.log.d("Perform element $elementNumber. Score changed from $oldScore to $score")
-        val oldElementNumber = elementNumber
-        elementNumber++
         this.log.d("Element number changed from $oldElementNumber to $elementNumber")
 
         // Update the UI state - which will update the current UI state with the new values
@@ -72,7 +73,7 @@ class RoutineCore : IRoutineCore {
     // Apply the deduction - This will be called when the "Deduction" button is clicked
     override fun applyDeduction() {
         // Ignore if deduction already been taken or not in the allow zone (2-10)
-        if (elementNumber <= 1 || elementNumber > 10 || deductionTaken) {
+        if (elementNumber <= 0 || elementNumber > 10 || deductionTaken) {
             return
         }
 
@@ -95,7 +96,7 @@ class RoutineCore : IRoutineCore {
 
         // Reset the score, element and deduction to the initial state
         score = 0
-        elementNumber = 1
+        elementNumber = 0
         deductionTaken = false
 
         // Update the UI state - which will update the current UI state with the new values
@@ -122,11 +123,11 @@ class RoutineCore : IRoutineCore {
     // Get the points for the current element - This will be called when the "Perform" button is clicked and to
     // get the correspond color
     override fun getPointsForCurrentElement(): Int {
-        if (elementNumber > 10) {
+        if (elementNumber < 0 || elementNumber > 10) {
             return 0
         }
         return when (elementNumber) {
-            in 1..3 -> 1
+            in 0..3 -> 1
             in 4..7 -> 2
             in 8..10 -> 3
             else -> 0
@@ -143,18 +144,18 @@ class RoutineCore : IRoutineCore {
     private fun updateUiState() {
         // Switch to the correspond color based on the elementNumber
         val scoreColor = when (elementNumber) {
-            in 1..3 -> RoutineScoreColor.BLUE
+            in 0..3 -> RoutineScoreColor.BLUE
             in 4..7 -> RoutineScoreColor.GREEN
             in 8..10 -> RoutineScoreColor.ORANGE
             else -> RoutineScoreColor.ORANGE // After 10th element, keep orange
         }
 
         // Check if the routine is complete
-        val isRoutineComplete = elementNumber > 10
+        val isRoutineComplete = elementNumber >= 10
         // Perform cannot be taken before the routine is complete.
         val isPerformEnabled = !isRoutineComplete && !deductionTaken
         // Deduction cannot be taken before the first element is completed.
-        val isDeductionEnabled = elementNumber > 1 && !isRoutineComplete && !deductionTaken
+        val isDeductionEnabled = elementNumber >= 1 && !isRoutineComplete && !deductionTaken
         
         // After the 10th element, a message should be displayed indicating the routine is complete.
         // At this point, only the "Reset" button is active.

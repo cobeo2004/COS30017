@@ -81,6 +81,7 @@ class MainActivity : AppCompatActivity() {
             routineCore.performElement()
             // Make toast to show the performed points
             Toast.makeText(this, "Performed! +${points}pts", Toast.LENGTH_SHORT).show()
+
         }
 
         // When deduction button is clicked
