@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assignment Một</string>
+    <string name="app_title">Hệ thống tính điểm cho bài tập sàn</string>
+    <string name="perform_button">Thực hiện</string>
+    <string name="deduction_button">Trừ điểm</string>
+    <string name="reset_button">Làm lại</string>
+    <string name="score_label">Số điểm hiện tại</string>
+    <string name="element_label">Phần</string>
+</resources>

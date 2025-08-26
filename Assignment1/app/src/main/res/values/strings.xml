@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AssignmentOne</string>
+    <string name="app_title">Gymnastics App</string>
+    <string name="perform_button">Perform</string>
+    <string name="deduction_button">Deduction</string>
+    <string name="reset_button">Reset</string>
+    <string name="score_label">Current Score:</string>
+    <string name="element_label">Element:</string>
+</resources>
