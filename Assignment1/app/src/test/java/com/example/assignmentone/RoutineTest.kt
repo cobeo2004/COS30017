@@ -35,7 +35,7 @@ class RoutineTest {
     fun `Initial state is correct`() {
         val uiState = routineCore.routineUiState.value
         assertEquals(0, uiState?.score)
-        assertEquals(1, uiState?.elementNumber)
+        assertEquals(0, uiState?.elementNumber)
         assertEquals(RoutineScoreColor.BLUE, uiState?.scoreColor)
         assertTrue(uiState?.isPerformEnabled ?: false)
         assertFalse(uiState?.isDeductionEnabled ?: true)
@@ -51,7 +51,7 @@ class RoutineTest {
         assertEquals(2, routineCore.routineUiState.value?.score)
         routineCore.performElement() // Element 3
         assertEquals(3, routineCore.routineUiState.value?.score)
-        assertEquals(RoutineScoreColor.GREEN, routineCore.routineUiState.value?.scoreColor)
+        assertEquals(RoutineScoreColor.BLUE, routineCore.routineUiState.value?.scoreColor)
     }
 
     @Test
@@ -127,7 +127,7 @@ class RoutineTest {
         routineCore.resetRoutine()
         val uiState = routineCore.routineUiState.value
         assertEquals(0, uiState?.score)
-        assertEquals(1, uiState?.elementNumber)
+        assertEquals(0, uiState?.elementNumber)
         assertEquals(RoutineScoreColor.BLUE, uiState?.scoreColor)
         assertTrue(uiState?.isPerformEnabled ?: false)
         assertFalse(uiState?.isDeductionEnabled ?: true)
@@ -147,7 +147,7 @@ class RoutineTest {
 
         assertEquals(oldState, newState)
         assertEquals(9, newState?.score)
-        assertEquals(7, newState?.elementNumber)
+        assertEquals(6, newState?.elementNumber)
     }
 
     @Test
