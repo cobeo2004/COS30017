@@ -26,7 +26,6 @@ class MainActivity : AppCompatActivity() {
     private lateinit var performButton: Button
     private lateinit var deductionButton: Button
     private lateinit var resetButton: Button
-    private lateinit var scoreLabelTextView: TextView
 
     // Simple logger - A wrapper around core.android.util
     private val log = SimpleLog("MainActivity")
@@ -47,7 +46,6 @@ class MainActivity : AppCompatActivity() {
         // Assign all components into the previously declared var
         scoreTextView = findViewById<TextView>(R.id.score_view)
         elementTextView = findViewById<TextView>(R.id.element_view)
-        scoreLabelTextView = findViewById<TextView>(R.id.score_label_view)
         performButton = findViewById<Button>(R.id.perform_button)
         deductionButton = findViewById<Button>(R.id.deduction_button)
         resetButton = findViewById<Button>(R.id.reset_button)
@@ -112,7 +110,7 @@ class MainActivity : AppCompatActivity() {
         routineCore.routineUiState.observe(this) { state ->
             // Set text state for the score and element
             scoreTextView.text = "${state.score}"
-            elementTextView.text = "${state.elementNumber}"
+            elementTextView.text = "Element: ${state.elementNumber}"
 
             // Set the background color based on the score color controlled by the UI State
             val color = when (state.scoreColor) {
@@ -120,12 +118,9 @@ class MainActivity : AppCompatActivity() {
                 RoutineScoreColor.GREEN -> Color.GREEN
                 RoutineScoreColor.ORANGE -> Color.rgb(255, 165, 0) // Orange
             }
-            scoreTextView.setBackgroundColor(color)
-            scoreLabelTextView.setBackgroundColor(color)
 
-            // Set all text colors to white
-            scoreTextView.setTextColor(Color.WHITE)
-            scoreLabelTextView.setTextColor(Color.WHITE)
+            // Set all text colors to be the same as routine color
+            scoreTextView.setTextColor(color)
 
             // Mute the buttons based on the UI State
             performButton.isEnabled = state.isPerformEnabled
