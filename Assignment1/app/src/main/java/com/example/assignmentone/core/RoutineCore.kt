@@ -27,9 +27,12 @@ class RoutineCore : IRoutineCore {
     // and Immutable for the UI to read
     private val _routineUiState = MutableLiveData<RoutineUiState>()
 
-    // Override the routineUiState with the private mutable live data - mark it as immutable
-    override val routineUiState: LiveData<RoutineUiState>
-        get() = _routineUiState
+    // Override the routineUiState by delegating the private mutable live data to expose it as immutable LiveData
+    // NOTE: This is supported with Kotlin 1.4+
+    override val routineUiState: LiveData<RoutineUiState> by this::_routineUiState
+
+    // For Kotlin < 1.4, we use the normal get() function
+    // override val routineUiState: LiveData<RoutineUiState> get() = _routineUiState
 
     // Initialize the routine core - This will be called when the activity is created
     init {

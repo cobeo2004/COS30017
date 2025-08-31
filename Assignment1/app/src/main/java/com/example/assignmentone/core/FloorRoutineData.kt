@@ -14,7 +14,7 @@ data class FloorRoutineData (
     init {
         // Check if the elements and points are in range
         if (this.elements < 0 || this.elements > 11) {
-            throw Error("Elements must be between 1 and 11")
+            throw Error("Elements must be between 0 and 11")
         }
         if (this.points < 0 || this.points > 20) {
             throw Error("Points must be between 0 and 20")
