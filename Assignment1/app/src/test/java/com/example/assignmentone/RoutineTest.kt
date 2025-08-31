@@ -12,6 +12,7 @@ import org.junit.Test
 
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 /**
  * Unit test for the RoutineCore class - to ensure that the RoutineCore is working correctly
@@ -24,6 +25,7 @@ import org.robolectric.RobolectricTestRunner
  * @property [InstantTaskExecutorRule] instantExecutorRule
  */
 @RunWith(RobolectricTestRunner::class)
+@Config(manifest = Config.NONE)
 class RoutineTest {
     @get:Rule
     var instantExecutorRule = InstantTaskExecutorRule()

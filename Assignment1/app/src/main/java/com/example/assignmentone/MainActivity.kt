@@ -15,6 +15,7 @@ import com.example.assignmentone.core.IRoutineCore
 import com.example.assignmentone.core.RoutineCore
 import com.example.assignmentone.core.RoutineScoreColor
 import com.example.assignmentone.utils.SimpleLog
+import java.util.Locale
 
 class MainActivity : AppCompatActivity() {
     // IRoutineCore - Will be init with the RoutineCore later on
@@ -110,7 +111,7 @@ class MainActivity : AppCompatActivity() {
         routineCore.routineUiState.observe(this) { state ->
             // Set text state for the score and element
             scoreTextView.text = "${state.score}"
-            elementTextView.text = "Element: ${state.elementNumber}"
+            elementTextView.text = if (Locale.getDefault().language != "vi") "Element: ${state.elementNumber}" else "Phần: ${state.elementNumber}"
 
             // Set the background color based on the score color controlled by the UI State
             val color = when (state.scoreColor) {
