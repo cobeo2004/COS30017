@@ -3,6 +3,7 @@ package com.example.assignmentone.core
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import com.example.assignmentone.utils.SimpleLog
+import java.util.Locale
 import kotlin.math.max
 import kotlin.math.min
 
@@ -33,6 +34,8 @@ class RoutineCore : IRoutineCore {
 
     // For Kotlin < 1.4, we use the normal get() function
     // override val routineUiState: LiveData<RoutineUiState> get() = _routineUiState
+
+    private fun getCurrentLanguage() = Locale.getDefault().language
 
     // Initialize the routine core - This will be called when the activity is created
     init {
@@ -165,7 +168,16 @@ class RoutineCore : IRoutineCore {
         val isResetEnabled = true // It's always active. But others are disabled on complete.
 
         // Completion message is only displayed when the routine is complete.
-        val completionMessage = if (isRoutineComplete) "Routine complete" else null
+        var completionMessage: String? = null;
+
+        if(isRoutineComplete) {
+            if(getCurrentLanguage() != "vi") {
+                completionMessage = "Routine complete!"
+            } else {
+                completionMessage = "Rèn luyện hoàn thành!"
+
+            }
+        }
 
         // Update the UI state with the new values
         val displayElementNumber = if (isRoutineComplete) 10 else elementNumber

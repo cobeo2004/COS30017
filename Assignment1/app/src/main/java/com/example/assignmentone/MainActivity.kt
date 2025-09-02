@@ -31,6 +31,8 @@ class MainActivity : AppCompatActivity() {
     // Simple logger - A wrapper around core.android.util
     private val log = SimpleLog("MainActivity")
 
+    private fun getCurrentLanguage() = Locale.getDefault().language
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -79,7 +81,8 @@ class MainActivity : AppCompatActivity() {
             // Perform the element
             routineCore.performElement()
             // Make toast to show the performed points
-            Toast.makeText(this, "Performed! +${points}pts", Toast.LENGTH_SHORT).show()
+            val textToShow = if (getCurrentLanguage() != "vi") "Performed! +${points}pts" else "Thực hiện! +${points}đt"
+            Toast.makeText(this, textToShow , Toast.LENGTH_SHORT).show()
 
         }
 
@@ -92,7 +95,8 @@ class MainActivity : AppCompatActivity() {
             // Perform the deduction
             routineCore.applyDeduction()
             // Make toast to show the deducted points
-            Toast.makeText(this, "Deduction! -2pts", Toast.LENGTH_SHORT).show()
+            val textToShow = if (getCurrentLanguage() != "vi") "Deducted! -2pts" else "Giảm! -2đt"
+            Toast.makeText(this, textToShow, Toast.LENGTH_SHORT).show()
         }
 
         // When reset button is clicked
@@ -104,14 +108,15 @@ class MainActivity : AppCompatActivity() {
             // Perform reset routine
             routineCore.resetRoutine()
             // Make toast to show the reset message
-            Toast.makeText(this, "Reset!", Toast.LENGTH_SHORT).show()
+            val textToShow = if (getCurrentLanguage() != "vi") "Reset!" else "Làm lại!"
+            Toast.makeText(this, textToShow, Toast.LENGTH_SHORT).show()
         }
 
         // Observe the UI state from RoutineCore
         routineCore.routineUiState.observe(this) { state ->
             // Set text state for the score and element
             scoreTextView.text = "${state.score}"
-            elementTextView.text = if (Locale.getDefault().language != "vi") "Element: ${state.elementNumber}" else "Phần: ${state.elementNumber}"
+            elementTextView.text = if (getCurrentLanguage() != "vi") "Element: ${state.elementNumber}" else "Phần: ${state.elementNumber}"
 
             // Set the background color based on the score color controlled by the UI State
             val color = when (state.scoreColor) {
