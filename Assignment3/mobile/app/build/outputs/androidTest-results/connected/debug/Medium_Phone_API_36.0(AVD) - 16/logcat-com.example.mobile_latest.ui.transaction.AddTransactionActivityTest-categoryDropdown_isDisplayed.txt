@@ -1,0 +1,58 @@
+11-02 13:12:34.207 14812 14830 I TestRunner: started: categoryDropdown_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)
+11-02 13:12:34.212 14812 14830 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-02 13:12:34.216   630  2138 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5b8ca985 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-02 13:12:34.218   479   578 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:34.221   479   479 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:34.225  1037  1037 W SplitSelectStateCtor: Missing session instanceIds
+11-02 13:12:34.225  1037  1037 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-02 13:12:34.236 14812 14812 I e.mobile_latest: AssetManager2(0xb40000738ce4c1d8) locale list changing from [] to [en-US]
+11-02 13:12:34.245   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.245   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.245   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.245   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.251 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47 in: PRE_ON_CREATE
+11-02 13:12:34.252 14812 14812 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+11-02 13:12:34.253 14812 14812 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-02 13:12:34.336 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47 in: CREATED
+11-02 13:12:34.337 14812 14812 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.337 14812 14812 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.338 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47 in: STARTED
+11-02 13:12:34.338 14812 14812 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.338 14812 14812 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.342 14812 14812 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-02 13:12:34.342 14812 14812 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-02 13:12:34.345 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47 in: RESUMED
+11-02 13:12:34.345 14812 14812 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.345 14812 14812 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@54eeb47
+11-02 13:12:34.363 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:34.363 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:34.420   630   657 I ActivityTaskManager: Displayed com.example.mobile_latest/.ui.transaction.AddTransactionActivity for user 0: +203ms
+11-02 13:12:34.482   630   752 I ImeTracker: com.example.mobile_latest:c15de81f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-02 13:12:34.485  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2084
+11-02 13:12:34.486   630   962 I ImeTracker: system_server:966d05e2: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-02 13:12:34.492  1353  1353 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+11-02 13:12:34.495  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1345 onStartInput(EditorInfo{EditorInfo{packageName=com.example.mobile_latest, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-02 13:12:34.497   630   660 I ImeTracker: system_server:966d05e2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-02 13:12:34.497  1353  1353 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+11-02 13:12:34.504 14812 14812 D InsetsController: hide(ime(), fromIme=false)
+11-02 13:12:34.504 14812 14812 I ImeTracker: com.example.mobile_latest:c15de81f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-02 13:12:34.562  1037  1037 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-02 13:12:34.574  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-02 13:12:34.693   885  1077 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@1d8b936
+11-02 13:12:34.696   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.696   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.696   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.696   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:34.696  1037  1037 D BaseDepthController: setSurface:
+11-02 13:12:34.696  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-02 13:12:34.696  1037  1037 D BaseDepthController: 	mBaseSurface: null
+11-02 13:12:34.697  1037  1037 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-02 13:12:34.697  1037  1037 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-02 13:12:34.697  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+11-02 13:12:34.697  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+11-02 13:12:34.697  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+11-02 13:12:34.697  1037  1037 D StatsLog: LAUNCHER_ONSTOP
+11-02 13:12:34.698  1037  1911 D GmsPlayProvider: Forcefully shut down the binder channel
+11-02 13:12:34.699  1037  1037 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-02 13:12:34.911 14812 14812 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131230793/com.example.mobile_latest:id/actvCategory>
+11-02 13:12:34.912 14812 14830 I TestRunner: finished: categoryDropdown_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)

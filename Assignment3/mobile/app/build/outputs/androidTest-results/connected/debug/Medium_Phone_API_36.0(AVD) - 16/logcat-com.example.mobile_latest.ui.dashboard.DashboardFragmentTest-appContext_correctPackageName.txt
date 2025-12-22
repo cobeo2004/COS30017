@@ -1,0 +1,2 @@
+11-02 13:12:23.164 14812 14830 I TestRunner: started: appContext_correctPackageName(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.165 14812 14830 I TestRunner: finished: appContext_correctPackageName(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

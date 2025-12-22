@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.mobile_latest.utils.CurrencyFormatterTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-11-02T02:01:20" hostname="Cos-MacBook-Pro.local" time="0.011">
+  <properties/>
+  <testcase name="format_decimalAmount_returnsFormattedCurrency" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.009"/>
+  <testcase name="formatWithSign_zeroIncome_returnsPositiveSign" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="formatWithSign_expense_returnsNegativeSign" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="formatWithSign_zeroExpense_returnsNegativeSign" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="formatWithSign_income_returnsPositiveSign" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="format_positiveAmount_returnsFormattedCurrency" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="format_largeAmount_returnsFormattedCurrency" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <testcase name="format_zeroAmount_returnsFormattedCurrency" classname="com.example.mobile_latest.utils.CurrencyFormatterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

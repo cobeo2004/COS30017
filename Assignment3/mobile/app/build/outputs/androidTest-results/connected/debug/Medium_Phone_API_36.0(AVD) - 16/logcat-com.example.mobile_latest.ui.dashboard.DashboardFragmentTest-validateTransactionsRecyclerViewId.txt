@@ -1,0 +1,2 @@
+11-02 13:12:23.167 14812 14830 I TestRunner: started: validateTransactionsRecyclerViewId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.168 14812 14830 I TestRunner: finished: validateTransactionsRecyclerViewId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

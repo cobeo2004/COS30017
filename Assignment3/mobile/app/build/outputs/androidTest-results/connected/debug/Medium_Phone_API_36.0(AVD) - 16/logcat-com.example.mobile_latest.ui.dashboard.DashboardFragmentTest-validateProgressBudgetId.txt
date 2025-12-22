@@ -1,0 +1,2 @@
+11-02 13:12:23.166 14812 14830 I TestRunner: started: validateProgressBudgetId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.166 14812 14830 I TestRunner: finished: validateProgressBudgetId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

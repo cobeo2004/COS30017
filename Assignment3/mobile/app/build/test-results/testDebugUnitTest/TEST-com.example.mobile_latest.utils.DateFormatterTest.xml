@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.mobile_latest.utils.DateFormatterTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-11-02T02:01:20" hostname="Cos-MacBook-Pro.local" time="0.008">
+  <properties/>
+  <testcase name="getCurrentMonthYear_returnsCurrentMonthYear" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.001"/>
+  <testcase name="formatDate_withCustomPattern_returnsCorrectFormat" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.002"/>
+  <testcase name="parseMonthYear_validDate_returnsDate" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.0"/>
+  <testcase name="formatRelativeDate_yesterday_returnsYesterday" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.0"/>
+  <testcase name="getMonthYearFromTimestamp_returnsCorrectMonthYear" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.0"/>
+  <testcase name="formatRelativeDate_today_returnsToday" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.001"/>
+  <testcase name="formatRelativeDate_oldDate_returnsFormattedDate" classname="com.example.mobile_latest.utils.DateFormatterTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,119 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.mobile_latest.test" >
+4
+5    <uses-sdk
+5-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:5:5-74
+6        android:minSdkVersion="26"
+6-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:5:15-41
+7        android:targetSdkVersion="35" />
+7-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:5:42-71
+8
+9    <instrumentation
+9-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:11:5-15:75
+10        android:name="androidx.test.runner.AndroidJUnitRunner"
+10-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:11:22-76
+11        android:functionalTest="false"
+11-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:14:22-52
+12        android:handleProfiling="false"
+12-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:13:22-53
+13        android:label="Tests for com.example.mobile_latest"
+13-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:15:22-73
+14        android:targetPackage="com.example.mobile_latest" />
+14-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:12:22-71
+15
+16    <queries>
+16-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:24:5-28:15
+17        <package android:name="androidx.test.orchestrator" />
+17-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:25:9-62
+17-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:25:18-59
+18        <package android:name="androidx.test.services" />
+18-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:26:9-58
+18-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:26:18-55
+19        <package android:name="com.google.android.apps.common.testing.services" />
+19-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:27:9-83
+19-->[androidx.test:runner:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/7b3e8da7fb4865c7c75f1b1a84ff13da/transformed/runner-1.7.0/AndroidManifest.xml:27:18-80
+20    </queries>
+21
+22    <uses-permission android:name="android.permission.REORDER_TASKS" />
+22-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:23:5-72
+22-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:23:22-69
+23
+24    <application
+24-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:7:5-9:19
+25        android:debuggable="true"
+26        android:extractNativeLibs="false" >
+27        <uses-library android:name="android.test.runner" />
+27-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:8:9-60
+27-->/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest16349033298566060707.xml:8:23-57
+28
+29        <activity
+29-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:26:9-35:20
+30            android:name="androidx.fragment.app.testing.EmptyFragmentActivity"
+30-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:27:13-79
+31            android:exported="true"
+31-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:28:13-36
+32            android:multiprocess="true"
+32-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:29:13-40
+33            android:taskAffinity=""
+33-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:30:13-36
+34            android:theme="@style/FragmentScenarioEmptyFragmentActivityTheme" >
+34-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:31:13-78
+35            <intent-filter>
+35-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:32:13-34:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:33:17-69
+36-->[androidx.fragment:fragment-testing-manifest:1.8.5] /Users/cobeo/.gradle/caches/8.11.1/transforms/09c245d0ca832c46992202d3ada9a91b/transformed/fragment-testing-manifest-1.8.5/AndroidManifest.xml:33:25-66
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:27:9-34:20
+40            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+40-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:28:13-99
+41            android:exported="true"
+41-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:29:13-36
+42            android:theme="@style/WhiteBackgroundTheme" >
+42-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:30:13-56
+43            <intent-filter android:priority="-100" >
+43-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+43-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:17-77
+44-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:27-74
+45            </intent-filter>
+46        </activity>
+47        <activity
+47-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:35:9-42:20
+48            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+48-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:36:13-95
+49            android:exported="true"
+49-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:37:13-36
+50            android:theme="@style/WhiteBackgroundTheme" >
+50-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:38:13-56
+51            <intent-filter android:priority="-100" >
+51-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+51-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:17-77
+52-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:27-74
+53            </intent-filter>
+54        </activity>
+55        <activity
+55-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:43:9-50:20
+56            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+56-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:44:13-103
+57            android:exported="true"
+57-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:45:13-36
+58            android:theme="@style/WhiteBackgroundDialogTheme" >
+58-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:46:13-62
+59            <intent-filter android:priority="-100" >
+59-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+59-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:17-77
+60-->[androidx.test:core:1.7.0] /Users/cobeo/.gradle/caches/8.11.1/transforms/9835bf5567fc095ae8488b03dfbfc614/transformed/core-1.7.0/AndroidManifest.xml:32:27-74
+61            </intent-filter>
+62        </activity>
+63    </application>
+64
+65</manifest>

@@ -1,0 +1,2 @@
+11-02 13:12:23.172 14812 14830 I TestRunner: started: validateFABButtonId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.173 14812 14830 I TestRunner: finished: validateFABButtonId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

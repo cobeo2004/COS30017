@@ -1,0 +1,6 @@
+11-02 13:12:23.072 14812 14830 I TestRunner: started: deleteBudget_removesFromDatabase(com.example.mobile_latest.data.local.dao.BudgetDaoTest)
+11-02 13:12:23.078  1447 14699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+11-02 13:12:23.079  1447 14699 I Icing   : Indexing done com.google.android.gms-apps
+11-02 13:12:23.091  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce57718) locale list changing from [] to [en-US]
+11-02 13:12:23.094 14812 14832 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+11-02 13:12:23.115 14812 14830 I TestRunner: finished: deleteBudget_removesFromDatabase(com.example.mobile_latest.data.local.dao.BudgetDaoTest)

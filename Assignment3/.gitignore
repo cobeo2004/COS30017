@@ -1,0 +1,4 @@
+*.md
+**/.*/
+.DS_Store
+**/google-services.json

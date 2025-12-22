@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/activity_transaction_list.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_transaction_list.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/item_category_dropdown.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/item_category_dropdown.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/item_transaction.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/fragment_dashboard.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/dialog_category_filter.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/dialog_category_filter.xml"
+    },
+    {
+        "merged": "com.example.mobile_latest.app-mergeDebugResources-53:/layout/fragment_summary.xml",
+        "source": "com.example.mobile_latest.app-main-56:/layout/fragment_summary.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/bottom_sheet_sort_options.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/bottom_sheet_sort_options.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/fragment_summary.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/fragment_summary.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/activity_add_transaction.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_add_transaction.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-mergeDebugResources-53:/layout/dialog_date_range_filter.xml",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/dialog_date_range_filter.xml"
+    }
+]

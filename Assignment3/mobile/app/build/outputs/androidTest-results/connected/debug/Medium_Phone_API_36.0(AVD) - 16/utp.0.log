@@ -1,0 +1,67 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.example.mobile_latest"
+    test_package: "com.example.mobile_latest.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/sdcard/Android/media/com.example.mobile_latest/additional_test_output"
+    }
+    args_map {
+      key: "package"
+      value: "com.example.mobile_latest"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/intermediates/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /sdcard/Android/media/com.example.mobile_latest/additional_test_output to /Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/Medium_Phone_API_36.0(AVD) - 16
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.example.mobile_latest for device emulator-5554.
+INFO: Uninstalling com.example.mobile_latest.test for device emulator-5554.
+INFO: Execute com.example.mobile_latest.ExampleInstrumentedTest.useAppContext: PASSED
+INFO: Execute com.example.mobile_latest.data.local.dao.BudgetDaoTest.deleteBudget_removesFromDatabase: PASSED
+INFO: Execute com.example.mobile_latest.data.local.dao.BudgetDaoTest.getBudgetByMonthSync_returnsCorrectBudget: PASSED
+INFO: Execute com.example.mobile_latest.data.local.dao.BudgetDaoTest.insertAndGetBudget: PASSED
+INFO: Execute com.example.mobile_latest.data.local.dao.BudgetDaoTest.updateBudget_updatesData: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateViewAllButtonId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateEmptyStateLayoutId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateBudgetCardId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.appContext_correctPackageName: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateProgressBudgetId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateTransactionsRecyclerViewId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateBudgetAmountId: PASSED
+INFO: Execute com.example.mobile_latest.ui.dashboard.DashboardFragmentTest.validateFABButtonId: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.transactionTypeToggle_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.canEnterTextInTitleField: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.amountInputField_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.categoryDropdown_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.saveButton_isClickable: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.notesInputField_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.cancelButton_isClickable: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.titleInputField_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.dateInputField_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.canEnterTextInAmountField: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.saveButton_isDisplayed: PASSED
+INFO: Execute com.example.mobile_latest.ui.transaction.AddTransactionActivityTest.cancelButton_isDisplayed: PASSED

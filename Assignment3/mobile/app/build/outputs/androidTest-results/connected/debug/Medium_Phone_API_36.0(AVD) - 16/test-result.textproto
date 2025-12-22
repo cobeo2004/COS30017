@@ -1,0 +1,1421 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2025-11-02T02:12:53.054964Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 25
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "ExampleInstrumentedTest"
+    test_package: "com.example.mobile_latest"
+    test_method: "useAppContext"
+    start_time {
+      seconds: 1762049543
+      nanos: 486000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 517000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ExampleInstrumentedTest-useAppContext.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BudgetDaoTest"
+    test_package: "com.example.mobile_latest.data.local.dao"
+    test_method: "deleteBudget_removesFromDatabase"
+    start_time {
+      seconds: 1762049543
+      nanos: 531000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 532000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.data.local.dao.BudgetDaoTest-deleteBudget_removesFromDatabase.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BudgetDaoTest"
+    test_package: "com.example.mobile_latest.data.local.dao"
+    test_method: "getBudgetByMonthSync_returnsCorrectBudget"
+    start_time {
+      seconds: 1762049543
+      nanos: 534000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 534000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.data.local.dao.BudgetDaoTest-getBudgetByMonthSync_returnsCorrectBudget.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BudgetDaoTest"
+    test_package: "com.example.mobile_latest.data.local.dao"
+    test_method: "insertAndGetBudget"
+    start_time {
+      seconds: 1762049543
+      nanos: 535000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 566000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.data.local.dao.BudgetDaoTest-insertAndGetBudget.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "BudgetDaoTest"
+    test_package: "com.example.mobile_latest.data.local.dao"
+    test_method: "updateBudget_updatesData"
+    start_time {
+      seconds: 1762049543
+      nanos: 567000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 568000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.data.local.dao.BudgetDaoTest-updateBudget_updatesData.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateViewAllButtonId"
+    start_time {
+      seconds: 1762049543
+      nanos: 569000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 570000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateViewAllButtonId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateEmptyStateLayoutId"
+    start_time {
+      seconds: 1762049543
+      nanos: 571000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 572000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateEmptyStateLayoutId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateBudgetCardId"
+    start_time {
+      seconds: 1762049543
+      nanos: 573000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 574000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateBudgetCardId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "appContext_correctPackageName"
+    start_time {
+      seconds: 1762049543
+      nanos: 575000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 576000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-appContext_correctPackageName.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateProgressBudgetId"
+    start_time {
+      seconds: 1762049543
+      nanos: 578000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 578000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateProgressBudgetId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateTransactionsRecyclerViewId"
+    start_time {
+      seconds: 1762049543
+      nanos: 579000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 584000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateTransactionsRecyclerViewId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateBudgetAmountId"
+    start_time {
+      seconds: 1762049543
+      nanos: 585000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 586000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateBudgetAmountId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DashboardFragmentTest"
+    test_package: "com.example.mobile_latest.ui.dashboard"
+    test_method: "validateFABButtonId"
+    start_time {
+      seconds: 1762049543
+      nanos: 586000000
+    }
+    end_time {
+      seconds: 1762049543
+      nanos: 587000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.dashboard.DashboardFragmentTest-validateFABButtonId.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "transactionTypeToggle_isDisplayed"
+    start_time {
+      seconds: 1762049543
+      nanos: 588000000
+    }
+    end_time {
+      seconds: 1762049545
+      nanos: 961000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-transactionTypeToggle_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "canEnterTextInTitleField"
+    start_time {
+      seconds: 1762049547
+      nanos: 266000000
+    }
+    end_time {
+      seconds: 1762049551
+      nanos: 45000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-canEnterTextInTitleField.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "amountInputField_isDisplayed"
+    start_time {
+      seconds: 1762049552
+      nanos: 589000000
+    }
+    end_time {
+      seconds: 1762049553
+      nanos: 503000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-amountInputField_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "categoryDropdown_isDisplayed"
+    start_time {
+      seconds: 1762049554
+      nanos: 626000000
+    }
+    end_time {
+      seconds: 1762049555
+      nanos: 319000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-categoryDropdown_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "saveButton_isClickable"
+    start_time {
+      seconds: 1762049556
+      nanos: 463000000
+    }
+    end_time {
+      seconds: 1762049557
+      nanos: 135000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-saveButton_isClickable.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "notesInputField_isDisplayed"
+    start_time {
+      seconds: 1762049558
+      nanos: 236000000
+    }
+    end_time {
+      seconds: 1762049558
+      nanos: 922000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-notesInputField_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "cancelButton_isClickable"
+    start_time {
+      seconds: 1762049560
+      nanos: 56000000
+    }
+    end_time {
+      seconds: 1762049560
+      nanos: 717000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-cancelButton_isClickable.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "titleInputField_isDisplayed"
+    start_time {
+      seconds: 1762049561
+      nanos: 821000000
+    }
+    end_time {
+      seconds: 1762049562
+      nanos: 450000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-titleInputField_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "dateInputField_isDisplayed"
+    start_time {
+      seconds: 1762049563
+      nanos: 650000000
+    }
+    end_time {
+      seconds: 1762049564
+      nanos: 373000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-dateInputField_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "canEnterTextInAmountField"
+    start_time {
+      seconds: 1762049565
+      nanos: 549000000
+    }
+    end_time {
+      seconds: 1762049567
+      nanos: 109000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-canEnterTextInAmountField.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "saveButton_isDisplayed"
+    start_time {
+      seconds: 1762049568
+      nanos: 271000000
+    }
+    end_time {
+      seconds: 1762049568
+      nanos: 971000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-saveButton_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "AddTransactionActivityTest"
+    test_package: "com.example.mobile_latest.ui.transaction"
+    test_method: "cancelButton_isDisplayed"
+    start_time {
+      seconds: 1762049570
+      nanos: 74000000
+    }
+    end_time {
+      seconds: 1762049570
+      nanos: 804000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/logcat-com.example.mobile_latest.ui.transaction.AddTransactionActivityTest-cancelButton_isDisplayed.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/Users/cobeo/Codes/SchoolWork/COS30017/Assignment3/mobile-latest/app/build/outputs/androidTest-results/connected/debug/Medium_Phone_API_36.0(AVD) - 16/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

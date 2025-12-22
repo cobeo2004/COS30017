@@ -1,0 +1,73 @@
+11-02 13:12:37.834 14812 14830 I TestRunner: started: notesInputField_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)
+11-02 13:12:37.835 14812 14830 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-02 13:12:37.837   630   933 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5b8ca985 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-02 13:12:37.843   479   500 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:37.845   885  1077 I ndroid.systemui: AssetManager2(0xb40000738ce73c38) locale list changing from [] to [en-US]
+11-02 13:12:37.847   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:37.847   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:37.847   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:37.847   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:37.851  1037  1037 W SplitSelectStateCtor: Missing session instanceIds
+11-02 13:12:37.851  1037  1037 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-02 13:12:37.855   479   479 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:37.861 14812 14812 I e.mobile_latest: AssetManager2(0xb40000738ce4cb38) locale list changing from [] to [en-US]
+11-02 13:12:37.864 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa in: PRE_ON_CREATE
+11-02 13:12:37.865 14812 14812 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-02 13:12:37.917 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa in: CREATED
+11-02 13:12:37.918 14812 14812 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa
+11-02 13:12:37.918 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa in: STARTED
+11-02 13:12:37.919 14812 14812 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa
+11-02 13:12:37.919 14812 14812 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-02 13:12:37.919 14812 14812 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-02 13:12:37.929 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa in: RESUMED
+11-02 13:12:37.929 14812 14812 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@c9293aa
+11-02 13:12:37.935 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:37.936 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:38.020   630   657 I ActivityTaskManager: Displayed com.example.mobile_latest/.ui.transaction.AddTransactionActivity for user 0: +178ms
+11-02 13:12:38.066   630   752 I ImeTracker: com.example.mobile_latest:d75a3dc3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-02 13:12:38.069 14812 14812 D InsetsController: hide(ime(), fromIme=false)
+11-02 13:12:38.069 14812 14812 I ImeTracker: com.example.mobile_latest:d75a3dc3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-02 13:12:38.084  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2084
+11-02 13:12:38.084  1353  1353 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+11-02 13:12:38.085   630   933 I ImeTracker: system_server:3b11cee5: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-02 13:12:38.085  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1345 onStartInput(EditorInfo{EditorInfo{packageName=com.example.mobile_latest, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-02 13:12:38.086   630   660 I ImeTracker: system_server:3b11cee5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-02 13:12:38.086  1353  1353 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+11-02 13:12:38.178  1037  1037 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-02 13:12:38.194  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-02 13:12:38.204  1037  1037 D BaseDepthController: setSurface:
+11-02 13:12:38.204  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-02 13:12:38.204  1037  1037 D BaseDepthController: 	mBaseSurface: null
+11-02 13:12:38.204  1037  1037 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-02 13:12:38.204  1037  1037 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-02 13:12:38.204  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+11-02 13:12:38.204  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+11-02 13:12:38.204  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+11-02 13:12:38.208  1037  1037 D StatsLog: LAUNCHER_ONSTOP
+11-02 13:12:38.209  1037  1037 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-02 13:12:38.217  1037  1911 D GmsPlayProvider: Forcefully shut down the binder channel
+11-02 13:12:38.281  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.281  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.281  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.282  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.282  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.282  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.282  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.283  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.283  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:38.297   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:38.297   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:38.297   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:38.297   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:38.299   885  1077 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@35d8e39
+11-02 13:12:38.398   630   648 I system_server: NativeAlloc concurrent mark compact GC freed 15MB AllocSpace bytes, 19(512KB) LOS objects, 40% free, 35MB/59MB, paused 853us,2.068ms total 516.753ms
+11-02 13:12:38.399   630   649 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:38.407   630   650 W System  : A resource failed to call close.
+11-02 13:12:38.411   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.411   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.412   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.412   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.412   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.412   630   650 W System  : A resource failed to call release.
+11-02 13:12:38.511 14812 14812 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131230940/com.example.mobile_latest:id/etNotes>
+11-02 13:12:38.512 14812 14830 I TestRunner: finished: notesInputField_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)

@@ -1,0 +1,213 @@
+11-02 13:12:23.174 14812 14830 I TestRunner: started: transactionTypeToggle_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)
+11-02 13:12:23.180 14812 14830 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+11-02 13:12:23.191   630  1760 I system_server: AssetManager2(0xb40000738cee1b98) locale list changing from [] to [en-US]
+11-02 13:12:23.194  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3f398) locale list changing from [] to [en-US]
+11-02 13:12:23.196   630  1760 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@5b8ca985 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-02 13:12:23.223  1037  1037 W SplitSelectStateCtor: Missing session instanceIds
+11-02 13:12:23.223  1037  1037 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+11-02 13:12:23.288   479   479 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:23.292   885  1077 I ndroid.systemui: AssetManager2(0xb40000738ce65b38) locale list changing from [] to [en-US]
+11-02 13:12:23.298   479   578 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+11-02 13:12:23.312 14812 14812 I e.mobile_latest: AssetManager2(0xb40000738ce37058) locale list changing from [] to [en-US]
+11-02 13:12:23.370 14812 14812 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+11-02 13:12:23.379 14812 14812 I e.mobile_latest: AssetManager2(0xb40000738ce38638) locale list changing from [] to [en-US]
+11-02 13:12:23.400   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:23.411   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:23.411   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:23.411   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:23.430 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9 in: PRE_ON_CREATE
+11-02 13:12:23.432 14812 14812 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+11-02 13:12:23.536  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce38318) locale list changing from [] to [en-US]
+11-02 13:12:23.551  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce46a58) locale list changing from [] to [en-US]
+11-02 13:12:23.553  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce42598) locale list changing from [] to [en-US]
+11-02 13:12:23.558  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3bb58) locale list changing from [] to [en-US]
+11-02 13:12:23.584 14812 14837 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+11-02 13:12:23.584 14812 14837 I EGL_emulation: Opening libGLESv2_emulation.so
+11-02 13:12:23.592  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5b8b8) locale list changing from [] to [en-US]
+11-02 13:12:23.599 14812 14812 D CompatChangeReporter: Compat change id reported: 63938206; UID 10244; state: ENABLED
+11-02 13:12:23.604  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3f078) locale list changing from [] to [en-US]
+11-02 13:12:23.627  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce415f8) locale list changing from [] to [en-US]
+11-02 13:12:23.642 14812 14837 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-02 13:12:23.647 14812 14837 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-02 13:12:23.684  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4a5b8) locale list changing from [] to [en-US]
+11-02 13:12:23.693  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce48038) locale list changing from [] to [en-US]
+11-02 13:12:23.703  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce45ab8) locale list changing from [] to [en-US]
+11-02 13:12:23.723  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce58cf8) locale list changing from [] to [en-US]
+11-02 13:12:23.727  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce37ff8) locale list changing from [] to [en-US]
+11-02 13:12:23.731  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4f0b8) locale list changing from [] to [en-US]
+11-02 13:12:23.798 14812 14812 D CompatChangeReporter: Compat change id reported: 270674727; UID 10244; state: ENABLED
+11-02 13:12:23.819  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce38c78) locale list changing from [] to [en-US]
+11-02 13:12:23.825  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce55af8) locale list changing from [] to [en-US]
+11-02 13:12:23.826  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce50698) locale list changing from [] to [en-US]
+11-02 13:12:23.831  1037  1037 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+11-02 13:12:23.832 14812 14812 D CompatChangeReporter: Compat change id reported: 352594277; UID 10244; state: ENABLED
+11-02 13:12:23.836  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce53258) locale list changing from [] to [en-US]
+11-02 13:12:23.840  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+11-02 13:12:23.870 14812 14812 D CompatChangeReporter: Compat change id reported: 303326708; UID 10244; state: ENABLED
+11-02 13:12:23.924  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce59978) locale list changing from [] to [en-US]
+11-02 13:12:23.954  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce64558) locale list changing from [] to [en-US]
+11-02 13:12:23.959  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5d1b8) locale list changing from [] to [en-US]
+11-02 13:12:23.960  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5a2d8) locale list changing from [] to [en-US]
+11-02 13:12:23.963  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5c218) locale list changing from [] to [en-US]
+11-02 13:12:23.968  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce59c98) locale list changing from [] to [en-US]
+11-02 13:12:23.974  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5d7f8) locale list changing from [] to [en-US]
+11-02 13:12:23.984  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce56778) locale list changing from [] to [en-US]
+11-02 13:12:23.987  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5a918) locale list changing from [] to [en-US]
+11-02 13:12:23.990  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce58398) locale list changing from [] to [en-US]
+11-02 13:12:24.010  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce56a98) locale list changing from [] to [en-US]
+11-02 13:12:24.033  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce444d8) locale list changing from [] to [en-US]
+11-02 13:12:24.069  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce41c38) locale list changing from [] to [en-US]
+11-02 13:12:24.079  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5af58) locale list changing from [] to [en-US]
+11-02 13:12:24.082  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce43858) locale list changing from [] to [en-US]
+11-02 13:12:24.084  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce447f8) locale list changing from [] to [en-US]
+11-02 13:12:24.087  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4af18) locale list changing from [] to [en-US]
+11-02 13:12:24.096  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce428b8) locale list changing from [] to [en-US]
+11-02 13:12:24.098  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce43538) locale list changing from [] to [en-US]
+11-02 13:12:24.123  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce441b8) locale list changing from [] to [en-US]
+11-02 13:12:24.131  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce40978) locale list changing from [] to [en-US]
+11-02 13:12:24.134  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3ed58) locale list changing from [] to [en-US]
+11-02 13:12:24.139  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce41918) locale list changing from [] to [en-US]
+11-02 13:12:24.151  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3fcf8) locale list changing from [] to [en-US]
+11-02 13:12:24.177  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce40658) locale list changing from [] to [en-US]
+11-02 13:12:24.180  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce45158) locale list changing from [] to [en-US]
+11-02 13:12:24.184  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce40fb8) locale list changing from [] to [en-US]
+11-02 13:12:24.188  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce528f8) locale list changing from [] to [en-US]
+11-02 13:12:24.196  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce48cb8) locale list changing from [] to [en-US]
+11-02 13:12:24.198  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce43218) locale list changing from [] to [en-US]
+11-02 13:12:24.205  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce36d38) locale list changing from [] to [en-US]
+11-02 13:12:24.211  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce47d18) locale list changing from [] to [en-US]
+11-02 13:12:24.214  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce492f8) locale list changing from [] to [en-US]
+11-02 13:12:24.216 14812 14812 D CompatChangeReporter: Compat change id reported: 309578419; UID 10244; state: ENABLED
+11-02 13:12:24.222  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4ce58) locale list changing from [] to [en-US]
+11-02 13:12:24.224 14812 14812 D DesktopModeFlags: Toggle override initialized to: OVERRIDE_UNSET
+11-02 13:12:24.233 14812 14812 I e.mobile_latest: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+11-02 13:12:24.237  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce50ff8) locale list changing from [] to [en-US]
+11-02 13:12:24.241  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4d498) locale list changing from [] to [en-US]
+11-02 13:12:24.244  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5b278) locale list changing from [] to [en-US]
+11-02 13:12:24.255  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce59018) locale list changing from [] to [en-US]
+11-02 13:12:24.266  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce42bd8) locale list changing from [] to [en-US]
+11-02 13:12:24.271 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9 in: CREATED
+11-02 13:12:24.272 14812 14812 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9
+11-02 13:12:24.273  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce52c18) locale list changing from [] to [en-US]
+11-02 13:12:24.277  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4ed98) locale list changing from [] to [en-US]
+11-02 13:12:24.280 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9 in: STARTED
+11-02 13:12:24.282 14812 14812 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9
+11-02 13:12:24.282 14812 14812 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+11-02 13:12:24.282 14812 14812 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-02 13:12:24.287  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5fa58) locale list changing from [] to [en-US]
+11-02 13:12:24.290  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce64238) locale list changing from [] to [en-US]
+11-02 13:12:24.295  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce62f78) locale list changing from [] to [en-US]
+11-02 13:12:24.296  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce61998) locale list changing from [] to [en-US]
+11-02 13:12:24.299  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce56458) locale list changing from [] to [en-US]
+11-02 13:12:24.304  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce44b18) locale list changing from [] to [en-US]
+11-02 13:12:24.308 14812 14812 D LifecycleMonitor: Lifecycle status change: com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9 in: RESUMED
+11-02 13:12:24.308 14812 14812 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.mobile_latest.ui.transaction.AddTransactionActivity@13b71e9
+11-02 13:12:24.313  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce62618) locale list changing from [] to [en-US]
+11-02 13:12:24.315  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce43b78) locale list changing from [] to [en-US]
+11-02 13:12:24.321  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce50058) locale list changing from [] to [en-US]
+11-02 13:12:24.324  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5edd8) locale list changing from [] to [en-US]
+11-02 13:12:24.330 14812 14812 D CompatChangeReporter: Compat change id reported: 349153669; UID 10244; state: ENABLED
+11-02 13:12:24.332 14812 14812 W HWUI    : Unknown dataspace 0
+11-02 13:12:24.345  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4a8d8) locale list changing from [] to [en-US]
+11-02 13:12:24.352  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3f9d8) locale list changing from [] to [en-US]
+11-02 13:12:24.361  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce63298) locale list changing from [] to [en-US]
+11-02 13:12:24.363  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce379b8) locale list changing from [] to [en-US]
+11-02 13:12:24.363  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4a298) locale list changing from [] to [en-US]
+11-02 13:12:24.365  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce522b8) locale list changing from [] to [en-US]
+11-02 13:12:24.367  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce49938) locale list changing from [] to [en-US]
+11-02 13:12:24.369  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4fd38) locale list changing from [] to [en-US]
+11-02 13:12:24.398  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4c4f8) locale list changing from [] to [en-US]
+11-02 13:12:24.416  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce55198) locale list changing from [] to [en-US]
+11-02 13:12:24.420  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4b558) locale list changing from [] to [en-US]
+11-02 13:12:24.427  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce47098) locale list changing from [] to [en-US]
+11-02 13:12:24.428 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:24.428 14812 14812 D AutofillManager: view not autofillable - has multiline input type
+11-02 13:12:24.437  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce49618) locale list changing from [] to [en-US]
+11-02 13:12:24.468  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce473b8) locale list changing from [] to [en-US]
+11-02 13:12:24.470  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce46738) locale list changing from [] to [en-US]
+11-02 13:12:24.472  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4c818) locale list changing from [] to [en-US]
+11-02 13:12:24.488  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4d7b8) locale list changing from [] to [en-US]
+11-02 13:12:24.490  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce37058) locale list changing from [] to [en-US]
+11-02 13:12:24.495  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce37378) locale list changing from [] to [en-US]
+11-02 13:12:24.506  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce33e58) locale list changing from [] to [en-US]
+11-02 13:12:24.508   479   578 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10244 pid=0
+11-02 13:12:24.508   479   578 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10244 => denied (1020 us)
+11-02 13:12:24.508   479   500 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10244 pid=14812
+11-02 13:12:24.508   479   500 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10244 => denied (826 us)
+11-02 13:12:24.508   479   500 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10244 pid=14812
+11-02 13:12:24.508   479   500 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10244 => denied (14 us)
+11-02 13:12:24.508   479   500 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10244 pid=14812
+11-02 13:12:24.508   479   500 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10244 => denied (34 us)
+11-02 13:12:24.508   479   578 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10244 pid=0
+11-02 13:12:24.508   479   578 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10244 => denied (124 us)
+11-02 13:12:24.524  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce35a78) locale list changing from [] to [en-US]
+11-02 13:12:24.528  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4b878) locale list changing from [] to [en-US]
+11-02 13:12:24.542  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce51958) locale list changing from [] to [en-US]
+11-02 13:12:24.544  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce395d8) locale list changing from [] to [en-US]
+11-02 13:12:24.606  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3c7d8) locale list changing from [] to [en-US]
+11-02 13:12:24.633  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5b598) locale list changing from [] to [en-US]
+11-02 13:12:24.652  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce589d8) locale list changing from [] to [en-US]
+11-02 13:12:24.705  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4d178) locale list changing from [] to [en-US]
+11-02 13:12:24.741  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce589d8) locale list changing from [] to [en-US]
+11-02 13:12:24.754  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce5b598) locale list changing from [] to [en-US]
+11-02 13:12:24.761  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce45dd8) locale list changing from [] to [en-US]
+11-02 13:12:24.766  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce395d8) locale list changing from [] to [en-US]
+11-02 13:12:24.775  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4cb38) locale list changing from [] to [en-US]
+11-02 13:12:24.776  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3aed8) locale list changing from [] to [en-US]
+11-02 13:12:24.776  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4b878) locale list changing from [] to [en-US]
+11-02 13:12:24.779  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce3c198) locale list changing from [] to [en-US]
+11-02 13:12:24.797  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce33e58) locale list changing from [] to [en-US]
+11-02 13:12:24.798   630  1218 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10244 pid=0
+11-02 13:12:24.800   630  1218 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10244 => denied (1305 us)
+11-02 13:12:24.800   630  1218 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10244 pid=0
+11-02 13:12:24.800   630  1218 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10244 => denied (52 us)
+11-02 13:12:24.800   630  1218 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10244 pid=0
+11-02 13:12:24.800   630  1218 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10244 => denied (14 us)
+11-02 13:12:24.801  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce37378) locale list changing from [] to [en-US]
+11-02 13:12:24.802  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce48358) locale list changing from [] to [en-US]
+11-02 13:12:24.829  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4beb8) locale list changing from [] to [en-US]
+11-02 13:12:24.839   630   657 I ActivityTaskManager: Displayed com.example.mobile_latest/.ui.transaction.AddTransactionActivity for user 0: +1s639ms
+11-02 13:12:24.846  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce37058) locale list changing from [] to [en-US]
+11-02 13:12:24.847  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4c1d8) locale list changing from [] to [en-US]
+11-02 13:12:24.852  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce48998) locale list changing from [] to [en-US]
+11-02 13:12:24.899  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce46738) locale list changing from [] to [en-US]
+11-02 13:12:24.904  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce473b8) locale list changing from [] to [en-US]
+11-02 13:12:24.922  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4c818) locale list changing from [] to [en-US]
+11-02 13:12:24.935  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce49618) locale list changing from [] to [en-US]
+11-02 13:12:24.991  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce48678) locale list changing from [] to [en-US]
+11-02 13:12:25.004  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce49f78) locale list changing from [] to [en-US]
+11-02 13:12:25.062  1281  2226 I FontLog : (REDACTED) Received query %s, URI %s
+11-02 13:12:25.073  1281  2226 I FontLog : (REDACTED) Query [%s] resolved to %s
+11-02 13:12:25.113  1281  2226 I FontLog : (REDACTED) Fetch %s end status %s
+11-02 13:12:25.154   885  1077 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda13@e3ee824
+11-02 13:12:25.159  1281  2226 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-02 13:12:25.170  1037  1037 D BaseDepthController: setSurface:
+11-02 13:12:25.170  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+11-02 13:12:25.170  1037  1037 D BaseDepthController: 	mBaseSurface: null
+11-02 13:12:25.171  1037  1037 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+11-02 13:12:25.181  1037  1037 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+11-02 13:12:25.181  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:4)
+11-02 13:12:25.181  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:1)
+11-02 13:12:25.181  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 72a59688580715d19f0e415c69e80376c2f062d1648c80db6730905005a27c20:34)
+11-02 13:12:25.183  1037  1037 D StatsLog: LAUNCHER_ONSTOP
+11-02 13:12:25.195  1037  1911 D GmsPlayProvider: Forcefully shut down the binder channel
+11-02 13:12:25.197  1281  2226 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+11-02 13:12:25.200  1037  1037 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+11-02 13:12:25.228   630   752 I ImeTracker: com.example.mobile_latest:e088afdc: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+11-02 13:12:25.319 14812 14812 D InsetsController: hide(ime(), fromIme=false)
+11-02 13:12:25.320 14812 14812 I ImeTracker: com.example.mobile_latest:e088afdc: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-02 13:12:25.366   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:25.366   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:25.366   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:25.366   542   542 W IPCThreadState: Sending oneway calls to frozen process.
+11-02 13:12:25.387  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:25.387  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:25.387  1037  1043 W System  : A resource failed to call release.
+11-02 13:12:25.404   630   933 I ImeTracker: system_server:4d53d71d: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+11-02 13:12:25.413   630   660 I ImeTracker: system_server:4d53d71d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-02 13:12:25.420  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2084
+11-02 13:12:25.445  1353  1353 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+11-02 13:12:25.452  1353  1353 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1345 onStartInput(EditorInfo{EditorInfo{packageName=com.example.mobile_latest, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+11-02 13:12:25.461 14812 14830 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+11-02 13:12:25.528 14812 14812 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131231294/com.example.mobile_latest:id/toggleTransactionType>
+11-02 13:12:25.556 14812 14830 I TestRunner: finished: transactionTypeToggle_isDisplayed(com.example.mobile_latest.ui.transaction.AddTransactionActivityTest)

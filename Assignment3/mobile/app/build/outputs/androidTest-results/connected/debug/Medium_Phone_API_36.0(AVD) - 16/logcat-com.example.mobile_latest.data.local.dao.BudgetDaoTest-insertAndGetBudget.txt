@@ -1,0 +1,2 @@
+11-02 13:12:23.132 14812 14830 I TestRunner: started: insertAndGetBudget(com.example.mobile_latest.data.local.dao.BudgetDaoTest)
+11-02 13:12:23.143 14812 14830 I TestRunner: finished: insertAndGetBudget(com.example.mobile_latest.data.local.dao.BudgetDaoTest)

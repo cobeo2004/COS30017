@@ -1,0 +1,2 @@
+11-02 13:12:23.160 14812 14830 I TestRunner: started: validateEmptyStateLayoutId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.161 14812 14830 I TestRunner: finished: validateEmptyStateLayoutId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

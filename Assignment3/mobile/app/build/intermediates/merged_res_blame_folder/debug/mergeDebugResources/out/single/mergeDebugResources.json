@@ -1,0 +1,222 @@
+[
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/menu_menu_transaction_list.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/menu/menu_transaction_list.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_investments.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_investments.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_item_transaction.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_item_category_dropdown.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/item_category_dropdown.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_sort.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_delete.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_transaction_black_24dp.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_transaction_black_24dp.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_dialog_date_range_filter.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/dialog_date_range_filter.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_freelance.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_freelance.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_shopping.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_shopping.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.mobile_latest.app-debug-54:/layout_fragment_summary.xml.flat",
+        "source": "com.example.mobile_latest.app-main-56:/layout/fragment_summary.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_bottom_sheet_sort_options.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/bottom_sheet_sort_options.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_food.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_food.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_activity_add_transaction.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_add_transaction.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_category.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_category.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_settings_black_24dp.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_settings_black_24dp.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_bills.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_bills.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_gifts.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_gifts.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/menu_menu_add_transaction.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/menu/menu_add_transaction.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_calendar.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_close.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_salary.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_salary.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_home_black_24dp.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_home_black_24dp.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_fragment_summary.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/fragment_summary.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/xml_backup_rules.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_entertainment.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_entertainment.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_arrow_forward.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_search.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_activity_transaction_list.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_transaction_list.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_arrow_back.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_fragment_dashboard.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_activity_main.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_transportation.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_transportation.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/layout_dialog_category_filter.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/layout/dialog_category_filter.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_other.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_other.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_add.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_arrow_drop_down.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_arrow_drop_down.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/navigation_mobile_navigation.xml.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/drawable_ic_healthcare.png.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/drawable/ic_healthcare.png"
+    },
+    {
+        "merged": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-debug-54:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/cobeo/.gradle/daemon/8.11.1/com.example.mobile_latest.app-main-56:/mipmap-xhdpi/ic_launcher.webp"
+    }
+]

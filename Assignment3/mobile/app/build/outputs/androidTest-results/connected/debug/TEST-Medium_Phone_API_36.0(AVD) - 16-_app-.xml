@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.example.mobile_latest.ExampleInstrumentedTest" tests="25" failures="0" errors="0" skipped="0" time="29.508" timestamp="2025-11-02T02:12:53" hostname="localhost">
+  <properties>
+    <property name="device" value="Medium_Phone_API_36.0(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="useAppContext" classname="com.example.mobile_latest.ExampleInstrumentedTest" time="0.006" />
+  <testcase name="deleteBudget_removesFromDatabase" classname="com.example.mobile_latest.data.local.dao.BudgetDaoTest" time="0.001" />
+  <testcase name="getBudgetByMonthSync_returnsCorrectBudget" classname="com.example.mobile_latest.data.local.dao.BudgetDaoTest" time="0.001" />
+  <testcase name="insertAndGetBudget" classname="com.example.mobile_latest.data.local.dao.BudgetDaoTest" time="0.032" />
+  <testcase name="updateBudget_updatesData" classname="com.example.mobile_latest.data.local.dao.BudgetDaoTest" time="0.001" />
+  <testcase name="validateViewAllButtonId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.002" />
+  <testcase name="validateEmptyStateLayoutId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.002" />
+  <testcase name="validateBudgetCardId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.001" />
+  <testcase name="appContext_correctPackageName" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.0" />
+  <testcase name="validateProgressBudgetId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.0" />
+  <testcase name="validateTransactionsRecyclerViewId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.001" />
+  <testcase name="validateBudgetAmountId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.001" />
+  <testcase name="validateFABButtonId" classname="com.example.mobile_latest.ui.dashboard.DashboardFragmentTest" time="0.0" />
+  <testcase name="transactionTypeToggle_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="2.383" />
+  <testcase name="canEnterTextInTitleField" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="3.795" />
+  <testcase name="amountInputField_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.914" />
+  <testcase name="categoryDropdown_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.694" />
+  <testcase name="saveButton_isClickable" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.672" />
+  <testcase name="notesInputField_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.686" />
+  <testcase name="cancelButton_isClickable" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.661" />
+  <testcase name="titleInputField_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.629" />
+  <testcase name="dateInputField_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.724" />
+  <testcase name="canEnterTextInAmountField" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="1.553" />
+  <testcase name="saveButton_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.7" />
+  <testcase name="cancelButton_isDisplayed" classname="com.example.mobile_latest.ui.transaction.AddTransactionActivityTest" time="0.731" />
+</testsuite>

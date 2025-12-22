@@ -1,0 +1,2 @@
+11-02 13:12:23.159 14812 14830 I TestRunner: started: validateViewAllButtonId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)
+11-02 13:12:23.160 14812 14830 I TestRunner: finished: validateViewAllButtonId(com.example.mobile_latest.ui.dashboard.DashboardFragmentTest)

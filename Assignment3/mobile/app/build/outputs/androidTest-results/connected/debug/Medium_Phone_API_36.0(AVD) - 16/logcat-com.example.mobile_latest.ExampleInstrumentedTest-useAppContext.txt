@@ -1,0 +1,2 @@
+11-02 13:12:23.067 14812 14830 I TestRunner: started: useAppContext(com.example.mobile_latest.ExampleInstrumentedTest)
+11-02 13:12:23.070 14812 14830 I TestRunner: finished: useAppContext(com.example.mobile_latest.ExampleInstrumentedTest)

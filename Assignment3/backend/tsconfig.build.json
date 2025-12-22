@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/**/*.ts", "src/**/*.graphql", "generated/**/*"],
+  "exclude": ["node_modules", "test", "dist", "**/*spec.ts"]
+}

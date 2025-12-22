@@ -1,0 +1,3 @@
+11-02 13:12:23.144 14812 14830 I TestRunner: started: updateBudget_updatesData(com.example.mobile_latest.data.local.dao.BudgetDaoTest)
+11-02 13:12:23.152  1857  2115 I .apps.wellbeing: AssetManager2(0xb40000738ce4d178) locale list changing from [] to [en-US]
+11-02 13:12:23.157 14812 14830 I TestRunner: finished: updateBudget_updatesData(com.example.mobile_latest.data.local.dao.BudgetDaoTest)
